@@ -8,3 +8,5 @@ Disclaimer: This is not originally my idea. This snake game is from one of YT tu
 Link to the YT tutorial by Ania Kubow: https://www.youtube.com/watch?v=rui2tRRVtc0
 
 The screenshot of the game is included.
+<img width="1888" height="851" alt="image" src="https://github.com/user-attachments/assets/6a3e001f-248c-4ac2-bdfc-a7021572491f" />
+
